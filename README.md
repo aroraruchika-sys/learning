@@ -7,4 +7,4 @@ examples, and hands-on exercises. It helps beginners understand data manipulatio
 
 **Objective:** To help beginners learn and practice Pandas step by step, build confidence, and develop practical data analysis skills.
 ## Attached files
-Along with this project, I have added some practice files to help gather data, improve understanding, and support better learning.
+Along with this project, I have added some practice CSV files to help gather data, improve understanding, and support better learning.
